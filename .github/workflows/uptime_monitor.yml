@@ -1,0 +1,26 @@
+name: Portfolio Uptime Monitor (Heures Ouvrees)
+
+on:
+  schedule:
+    # Toutes les 10 minutes, Lundi-Vendredi, 07h00-16h59 UTC (08h00-18h00 Cotonou / Paris)
+    # Reste sous le quota gratuit Render (3 services x 10h x 22j = ~660h < 750h/mois)
+    - cron: "*/10 7-16 * * 1-5"
+  workflow_dispatch:
+
+jobs:
+  ping-apps:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping des 5 plateformes deployees
+        run: |
+          URLS=(
+            "https://novaretail-360-ra8tyxpocwnmhg3tdhhmag.streamlit.app/"
+            "https://bidpilot-ai-xtb3tv3pbtq2fvswe6kjyd.streamlit.app/"
+            "https://orbis-mdm-demo.onrender.com/"
+            "https://clarte-decision-afrique.onrender.com/"
+            "https://arbitre-chat-ia.onrender.com/"
+          )
+          for url in "${URLS[@]}"; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 60 "$url" || echo "ERR")
+            echo "$url -> HTTP $code"
+          done
