@@ -32,7 +32,6 @@ from src.ai.sql_copilot import SUGGESTED_QUESTIONS, ask_copilot
 
 st.set_page_config(
     page_title="NovaRetail 360 | Plateforme Data, MDM, EPM & IA",
-    page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded",
 )
