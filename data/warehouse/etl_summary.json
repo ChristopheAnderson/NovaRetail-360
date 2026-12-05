@@ -1,0 +1,23 @@
+{
+  "crm_raw_records": 1952,
+  "golden_records": 1536,
+  "duplicates_resolved": 416,
+  "quality_before": {
+    "records": 1952,
+    "completeness": 92.5,
+    "validity": 81.0,
+    "uniqueness": 89.6,
+    "overall_score": 88.0
+  },
+  "quality_after": {
+    "records": 1536,
+    "completeness": 95.1,
+    "validity": 100.0,
+    "uniqueness": 100.0,
+    "overall_score": 98.3
+  },
+  "erp_raw_tx": 29450,
+  "erp_clean_tx": 29400,
+  "dup_tx_removed": 35,
+  "neg_qty_removed": 15
+}

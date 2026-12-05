@@ -1,0 +1,25 @@
+product_id,product_name,category,unit_price,unit_cost
+PRD_01,"Laptop Pro 15""",Informatique & IA,1250.0,820.0
+PRD_02,Workstation Data X1,Informatique & IA,2100.0,1400.0
+PRD_03,"Tablette Business 11""",Informatique & IA,620.0,410.0
+PRD_04,Écran 4K UltraWide,Informatique & IA,540.0,340.0
+PRD_05,Serveur Edge Compact,Informatique & IA,3200.0,2150.0
+PRD_06,Station Accueil USB-C,Informatique & IA,180.0,95.0
+PRD_07,Smartphone Flagship 5G,Électronique,950.0,640.0
+PRD_08,Casque ANC Studio,Électronique,290.0,165.0
+PRD_09,Montre Connectée Pro,Électronique,340.0,200.0
+PRD_10,Vidéoprojecteur Laser,Électronique,1150.0,760.0
+PRD_11,Système Visio Conférence,Électronique,890.0,560.0
+PRD_12,Enceinte Smart Pro,Électronique,220.0,125.0
+PRD_13,Climatiseur Inverter Eco,Électroménager,780.0,510.0
+PRD_14,Réfrigérateur Smart Twin,Électroménager,1120.0,740.0
+PRD_15,Machine Expresso Pro,Électroménager,690.0,420.0
+PRD_16,Purificateur d'Air HEPA,Électroménager,310.0,185.0
+PRD_17,Onduleur Solaire 3kVA,Électroménager,960.0,650.0
+PRD_18,Lave-Linge Eco 9kg,Électroménager,590.0,390.0
+PRD_19,Pack Sécurité Réseau,Accessoires Pro,450.0,210.0
+PRD_20,Clavier Mécanique Sans Fil,Accessoires Pro,130.0,68.0
+PRD_21,Souris Ergonomique Pro,Accessoires Pro,95.0,45.0
+PRD_22,SSD Externe NVMe 2To,Accessoires Pro,210.0,125.0
+PRD_23,Webcam 4K IA Auto-Frame,Accessoires Pro,175.0,92.0
+PRD_24,Routeur Wi-Fi 6E Mesh,Accessoires Pro,320.0,190.0

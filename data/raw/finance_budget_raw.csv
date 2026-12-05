@@ -1,0 +1,385 @@
+budget_month,country,category,budget_revenue_eur,budget_margin_eur
+2025-01-01,France,Informatique & IA,237588.77,72648.94
+2025-01-01,France,Électronique,86714.8,27812.43
+2025-01-01,France,Électroménager,126547.46,42043.2
+2025-01-01,France,Accessoires Pro,36618.62,16708.04
+2025-01-01,Maroc,Informatique & IA,192428.32,55362.36
+2025-01-01,Maroc,Électronique,78502.18,24726.72
+2025-01-01,Maroc,Électroménager,60887.82,18825.93
+2025-01-01,Maroc,Accessoires Pro,23363.94,10743.33
+2025-01-01,Côte d'Ivoire,Informatique & IA,123988.22,36054.1
+2025-01-01,Côte d'Ivoire,Électronique,44035.63,15521.93
+2025-01-01,Côte d'Ivoire,Électroménager,69333.01,25084.42
+2025-01-01,Côte d'Ivoire,Accessoires Pro,22553.18,9774.93
+2025-01-01,Bénin,Informatique & IA,135165.06,42253.85
+2025-01-01,Bénin,Électronique,53515.8,18560.72
+2025-01-01,Bénin,Électroménager,63163.12,19175.89
+2025-01-01,Bénin,Accessoires Pro,13079.83,6143.87
+2025-02-01,France,Informatique & IA,181487.97,55509.26
+2025-02-01,France,Électronique,107000.92,33984.97
+2025-02-01,France,Électroménager,114237.0,39924.39
+2025-02-01,France,Accessoires Pro,32099.06,14771.76
+2025-02-01,Maroc,Informatique & IA,141684.75,41198.29
+2025-02-01,Maroc,Électronique,79143.34,24666.62
+2025-02-01,Maroc,Électroménager,65395.21,22155.47
+2025-02-01,Maroc,Accessoires Pro,19055.25,8514.72
+2025-02-01,Côte d'Ivoire,Informatique & IA,80622.29,27748.78
+2025-02-01,Côte d'Ivoire,Électronique,58995.13,17981.07
+2025-02-01,Côte d'Ivoire,Électroménager,76905.0,26185.3
+2025-02-01,Côte d'Ivoire,Accessoires Pro,22997.46,10671.66
+2025-02-01,Bénin,Informatique & IA,84541.26,25151.25
+2025-02-01,Bénin,Électronique,36861.43,11661.03
+2025-02-01,Bénin,Électroménager,57993.25,18765.66
+2025-02-01,Bénin,Accessoires Pro,13393.0,5554.98
+2025-03-01,France,Informatique & IA,219655.26,69865.75
+2025-03-01,France,Électronique,97852.26,31159.54
+2025-03-01,France,Électroménager,138156.83,43927.5
+2025-03-01,France,Accessoires Pro,35185.36,15055.17
+2025-03-01,Maroc,Informatique & IA,132564.82,39990.47
+2025-03-01,Maroc,Électronique,72191.27,24005.43
+2025-03-01,Maroc,Électroménager,87754.86,26757.29
+2025-03-01,Maroc,Accessoires Pro,24557.03,11877.18
+2025-03-01,Côte d'Ivoire,Informatique & IA,99657.24,33021.59
+2025-03-01,Côte d'Ivoire,Électronique,59323.26,19840.4
+2025-03-01,Côte d'Ivoire,Électroménager,71162.81,23848.92
+2025-03-01,Côte d'Ivoire,Accessoires Pro,22857.83,9775.69
+2025-03-01,Bénin,Informatique & IA,106427.96,31675.56
+2025-03-01,Bénin,Électronique,69470.09,22867.79
+2025-03-01,Bénin,Électroménager,91497.21,29239.04
+2025-03-01,Bénin,Accessoires Pro,15719.95,7153.07
+2025-04-01,France,Informatique & IA,221068.0,68144.81
+2025-04-01,France,Électronique,98420.86,32856.16
+2025-04-01,France,Électroménager,137784.5,41618.48
+2025-04-01,France,Accessoires Pro,35890.97,16092.29
+2025-04-01,Maroc,Informatique & IA,169274.34,54022.89
+2025-04-01,Maroc,Électronique,65903.9,24836.85
+2025-04-01,Maroc,Électroménager,108089.12,33604.01
+2025-04-01,Maroc,Accessoires Pro,33804.2,15334.15
+2025-04-01,Côte d'Ivoire,Informatique & IA,132895.02,39458.61
+2025-04-01,Côte d'Ivoire,Électronique,78659.43,24811.95
+2025-04-01,Côte d'Ivoire,Électroménager,59560.84,19881.92
+2025-04-01,Côte d'Ivoire,Accessoires Pro,23472.44,9746.84
+2025-04-01,Bénin,Informatique & IA,137723.07,41379.22
+2025-04-01,Bénin,Électronique,57263.82,20194.63
+2025-04-01,Bénin,Électroménager,81177.76,24155.89
+2025-04-01,Bénin,Accessoires Pro,36228.81,14913.96
+2025-05-01,France,Informatique & IA,262233.25,76991.32
+2025-05-01,France,Électronique,112569.52,39933.12
+2025-05-01,France,Électroménager,127500.99,40230.01
+2025-05-01,France,Accessoires Pro,52516.1,23884.8
+2025-05-01,Maroc,Informatique & IA,195719.88,57178.89
+2025-05-01,Maroc,Électronique,93143.0,33820.97
+2025-05-01,Maroc,Électroménager,103208.49,30527.91
+2025-05-01,Maroc,Accessoires Pro,28958.97,13112.28
+2025-05-01,Côte d'Ivoire,Informatique & IA,157038.67,46428.85
+2025-05-01,Côte d'Ivoire,Électronique,47330.53,15713.04
+2025-05-01,Côte d'Ivoire,Électroménager,89836.18,26042.06
+2025-05-01,Côte d'Ivoire,Accessoires Pro,19578.48,8352.38
+2025-05-01,Bénin,Informatique & IA,98280.87,28004.25
+2025-05-01,Bénin,Électronique,84257.2,27446.24
+2025-05-01,Bénin,Électroménager,88270.55,28688.42
+2025-05-01,Bénin,Accessoires Pro,34924.58,16138.05
+2025-06-01,France,Informatique & IA,214030.75,69496.83
+2025-06-01,France,Électronique,116600.18,35875.19
+2025-06-01,France,Électroménager,166840.22,53090.16
+2025-06-01,France,Accessoires Pro,48237.24,21645.64
+2025-06-01,Maroc,Informatique & IA,201300.27,54748.57
+2025-06-01,Maroc,Électronique,95413.22,29404.96
+2025-06-01,Maroc,Électroménager,112295.89,34309.09
+2025-06-01,Maroc,Accessoires Pro,34669.92,15526.09
+2025-06-01,Côte d'Ivoire,Informatique & IA,168894.66,49335.34
+2025-06-01,Côte d'Ivoire,Électronique,85091.71,24997.18
+2025-06-01,Côte d'Ivoire,Électroménager,96624.03,30423.66
+2025-06-01,Côte d'Ivoire,Accessoires Pro,23842.43,10546.92
+2025-06-01,Bénin,Informatique & IA,119662.18,39158.67
+2025-06-01,Bénin,Électronique,53318.82,18151.23
+2025-06-01,Bénin,Électroménager,71522.55,23162.42
+2025-06-01,Bénin,Accessoires Pro,24461.28,9893.69
+2025-07-01,France,Informatique & IA,208524.84,65672.76
+2025-07-01,France,Électronique,104880.63,32502.66
+2025-07-01,France,Électroménager,95461.79,31234.61
+2025-07-01,France,Accessoires Pro,44294.7,21114.68
+2025-07-01,Maroc,Informatique & IA,159616.57,44154.87
+2025-07-01,Maroc,Électronique,77682.24,27245.38
+2025-07-01,Maroc,Électroménager,98928.75,28057.74
+2025-07-01,Maroc,Accessoires Pro,28470.35,12476.26
+2025-07-01,Côte d'Ivoire,Informatique & IA,157911.94,47833.29
+2025-07-01,Côte d'Ivoire,Électronique,78656.78,23871.0
+2025-07-01,Côte d'Ivoire,Électroménager,88882.96,27375.43
+2025-07-01,Côte d'Ivoire,Accessoires Pro,28368.03,11460.89
+2025-07-01,Bénin,Informatique & IA,98437.18,27745.55
+2025-07-01,Bénin,Électronique,62844.84,19984.07
+2025-07-01,Bénin,Électroménager,81412.49,28033.27
+2025-07-01,Bénin,Accessoires Pro,24278.64,11152.45
+2025-08-01,France,Informatique & IA,300719.06,81852.18
+2025-08-01,France,Électronique,92539.56,31813.22
+2025-08-01,France,Électroménager,137603.88,46758.4
+2025-08-01,France,Accessoires Pro,42935.46,19777.69
+2025-08-01,Maroc,Informatique & IA,183490.38,56188.15
+2025-08-01,Maroc,Électronique,54447.82,19067.72
+2025-08-01,Maroc,Électroménager,70781.15,22266.68
+2025-08-01,Maroc,Accessoires Pro,38140.92,15991.58
+2025-08-01,Côte d'Ivoire,Informatique & IA,128411.09,41157.84
+2025-08-01,Côte d'Ivoire,Électronique,71335.64,22578.22
+2025-08-01,Côte d'Ivoire,Électroménager,99391.79,28652.36
+2025-08-01,Côte d'Ivoire,Accessoires Pro,19937.83,8471.3
+2025-08-01,Bénin,Informatique & IA,85730.35,27506.62
+2025-08-01,Bénin,Électronique,67972.92,20574.28
+2025-08-01,Bénin,Électroménager,78937.04,25226.73
+2025-08-01,Bénin,Accessoires Pro,22611.46,9384.26
+2025-09-01,France,Informatique & IA,239952.24,71033.75
+2025-09-01,France,Électronique,121003.18,40048.82
+2025-09-01,France,Électroménager,153250.78,47081.03
+2025-09-01,France,Accessoires Pro,38118.32,16167.33
+2025-09-01,Maroc,Informatique & IA,267397.11,78761.67
+2025-09-01,Maroc,Électronique,91150.36,28489.2
+2025-09-01,Maroc,Électroménager,91366.09,30285.6
+2025-09-01,Maroc,Accessoires Pro,35241.72,17115.8
+2025-09-01,Côte d'Ivoire,Informatique & IA,175271.41,51753.79
+2025-09-01,Côte d'Ivoire,Électronique,77345.84,27945.92
+2025-09-01,Côte d'Ivoire,Électroménager,99378.11,33577.46
+2025-09-01,Côte d'Ivoire,Accessoires Pro,37527.23,16944.33
+2025-09-01,Bénin,Informatique & IA,186167.33,53037.7
+2025-09-01,Bénin,Électronique,84584.76,28077.28
+2025-09-01,Bénin,Électroménager,96988.24,32797.12
+2025-09-01,Bénin,Accessoires Pro,22645.61,9779.88
+2025-10-01,France,Informatique & IA,303959.22,89165.83
+2025-10-01,France,Électronique,158173.4,52119.37
+2025-10-01,France,Électroménager,159958.44,50305.75
+2025-10-01,France,Accessoires Pro,46975.93,22461.12
+2025-10-01,Maroc,Informatique & IA,242704.84,68543.07
+2025-10-01,Maroc,Électronique,88613.21,31945.07
+2025-10-01,Maroc,Électroménager,77923.99,26941.54
+2025-10-01,Maroc,Accessoires Pro,33322.49,14355.41
+2025-10-01,Côte d'Ivoire,Informatique & IA,210516.3,58620.17
+2025-10-01,Côte d'Ivoire,Électronique,56462.91,19974.58
+2025-10-01,Côte d'Ivoire,Électroménager,105844.56,32009.71
+2025-10-01,Côte d'Ivoire,Accessoires Pro,30920.91,12913.04
+2025-10-01,Bénin,Informatique & IA,146657.06,43372.39
+2025-10-01,Bénin,Électronique,87201.86,28417.97
+2025-10-01,Bénin,Électroménager,91482.99,28185.82
+2025-10-01,Bénin,Accessoires Pro,36616.89,16735.4
+2025-11-01,France,Informatique & IA,273466.12,81544.09
+2025-11-01,France,Électronique,174104.29,59121.23
+2025-11-01,France,Électroménager,189920.38,62043.6
+2025-11-01,France,Accessoires Pro,55823.02,25007.77
+2025-11-01,Maroc,Informatique & IA,162558.0,50850.12
+2025-11-01,Maroc,Électronique,137678.78,42544.29
+2025-11-01,Maroc,Électroménager,129676.27,42810.41
+2025-11-01,Maroc,Accessoires Pro,34383.15,16013.09
+2025-11-01,Côte d'Ivoire,Informatique & IA,207539.96,61404.04
+2025-11-01,Côte d'Ivoire,Électronique,112554.01,36179.22
+2025-11-01,Côte d'Ivoire,Électroménager,152493.4,46386.17
+2025-11-01,Côte d'Ivoire,Accessoires Pro,27062.24,11234.15
+2025-11-01,Bénin,Informatique & IA,194687.82,55563.55
+2025-11-01,Bénin,Électronique,78841.03,27136.69
+2025-11-01,Bénin,Électroménager,122619.52,37875.38
+2025-11-01,Bénin,Accessoires Pro,28072.78,11250.27
+2025-12-01,France,Informatique & IA,378902.87,123070.61
+2025-12-01,France,Électronique,188366.84,56512.67
+2025-12-01,France,Électroménager,198241.22,60233.94
+2025-12-01,France,Accessoires Pro,61172.86,24724.3
+2025-12-01,Maroc,Informatique & IA,185129.93,55982.55
+2025-12-01,Maroc,Électronique,97206.28,35084.65
+2025-12-01,Maroc,Électroménager,156174.07,49185.54
+2025-12-01,Maroc,Accessoires Pro,48289.58,22578.09
+2025-12-01,Côte d'Ivoire,Informatique & IA,246407.15,66088.83
+2025-12-01,Côte d'Ivoire,Électronique,98280.28,32021.11
+2025-12-01,Côte d'Ivoire,Électroménager,105451.77,32469.54
+2025-12-01,Côte d'Ivoire,Accessoires Pro,44755.11,21939.09
+2025-12-01,Bénin,Informatique & IA,179131.98,49660.96
+2025-12-01,Bénin,Électronique,102525.28,30253.07
+2025-12-01,Bénin,Électroménager,130724.79,45259.72
+2025-12-01,Bénin,Accessoires Pro,40348.2,17620.77
+2026-01-01,France,Informatique & IA,187298.92,56355.07
+2026-01-01,France,Électronique,113532.5,40914.65
+2026-01-01,France,Électroménager,124001.77,40110.56
+2026-01-01,France,Accessoires Pro,48557.48,21798.05
+2026-01-01,Maroc,Informatique & IA,176173.43,57225.8
+2026-01-01,Maroc,Électronique,91750.59,27614.5
+2026-01-01,Maroc,Électroménager,92752.82,31843.75
+2026-01-01,Maroc,Accessoires Pro,29799.21,12957.12
+2026-01-01,Côte d'Ivoire,Informatique & IA,167435.27,52178.28
+2026-01-01,Côte d'Ivoire,Électronique,68237.57,23269.47
+2026-01-01,Côte d'Ivoire,Électroménager,95402.07,29777.43
+2026-01-01,Côte d'Ivoire,Accessoires Pro,20223.43,8627.41
+2026-01-01,Bénin,Informatique & IA,114325.98,37412.15
+2026-01-01,Bénin,Électronique,91374.02,27969.01
+2026-01-01,Bénin,Électroménager,87631.87,26069.42
+2026-01-01,Bénin,Accessoires Pro,14075.96,5597.85
+2026-02-01,France,Informatique & IA,206736.63,59676.55
+2026-02-01,France,Électronique,102323.99,31105.95
+2026-02-01,France,Électroménager,149286.32,48698.97
+2026-02-01,France,Accessoires Pro,38307.22,18114.47
+2026-02-01,Maroc,Informatique & IA,145494.53,44577.53
+2026-02-01,Maroc,Électronique,77844.46,27129.98
+2026-02-01,Maroc,Électroménager,93276.7,31790.37
+2026-02-01,Maroc,Accessoires Pro,29407.96,11810.41
+2026-02-01,Côte d'Ivoire,Informatique & IA,176158.58,50752.6
+2026-02-01,Côte d'Ivoire,Électronique,91124.68,32419.82
+2026-02-01,Côte d'Ivoire,Électroménager,93661.94,29997.76
+2026-02-01,Côte d'Ivoire,Accessoires Pro,25862.82,11949.01
+2026-02-01,Bénin,Informatique & IA,143317.78,41039.24
+2026-02-01,Bénin,Électronique,80595.74,26451.95
+2026-02-01,Bénin,Électroménager,73813.21,22181.83
+2026-02-01,Bénin,Accessoires Pro,22975.35,9725.75
+2026-03-01,France,Informatique & IA,205144.09,59156.46
+2026-03-01,France,Électronique,104156.51,33289.23
+2026-03-01,France,Électroménager,148266.03,41568.28
+2026-03-01,France,Accessoires Pro,39275.8,18555.78
+2026-03-01,Maroc,Informatique & IA,171989.05,53667.88
+2026-03-01,Maroc,Électronique,92222.72,33292.7
+2026-03-01,Maroc,Électroménager,102955.02,32468.8
+2026-03-01,Maroc,Accessoires Pro,36661.64,17689.94
+2026-03-01,Côte d'Ivoire,Informatique & IA,183426.05,56165.74
+2026-03-01,Côte d'Ivoire,Électronique,55365.34,20618.23
+2026-03-01,Côte d'Ivoire,Électroménager,87697.51,28133.58
+2026-03-01,Côte d'Ivoire,Accessoires Pro,29157.11,13404.0
+2026-03-01,Bénin,Informatique & IA,143643.23,43628.8
+2026-03-01,Bénin,Électronique,77990.29,23926.09
+2026-03-01,Bénin,Électroménager,106087.58,34778.89
+2026-03-01,Bénin,Accessoires Pro,26046.4,11100.36
+2026-04-01,France,Informatique & IA,269734.61,74373.26
+2026-04-01,France,Électronique,123840.22,43258.76
+2026-04-01,France,Électroménager,141091.24,47035.32
+2026-04-01,France,Accessoires Pro,36038.39,18160.37
+2026-04-01,Maroc,Informatique & IA,223483.92,63005.59
+2026-04-01,Maroc,Électronique,93248.76,27626.38
+2026-04-01,Maroc,Électroménager,99882.04,33646.35
+2026-04-01,Maroc,Accessoires Pro,39275.95,18173.93
+2026-04-01,Côte d'Ivoire,Informatique & IA,209332.67,69543.15
+2026-04-01,Côte d'Ivoire,Électronique,81267.69,25916.27
+2026-04-01,Côte d'Ivoire,Électroménager,111759.83,33303.18
+2026-04-01,Côte d'Ivoire,Accessoires Pro,26307.82,11570.54
+2026-04-01,Bénin,Informatique & IA,182072.53,46315.61
+2026-04-01,Bénin,Électronique,92160.81,30376.48
+2026-04-01,Bénin,Électroménager,91315.5,30390.83
+2026-04-01,Bénin,Accessoires Pro,21922.75,10822.78
+2026-05-01,France,Informatique & IA,219335.95,64495.52
+2026-05-01,France,Électronique,114713.05,38581.65
+2026-05-01,France,Électroménager,129877.07,38964.31
+2026-05-01,France,Accessoires Pro,55879.82,24205.03
+2026-05-01,Maroc,Informatique & IA,200090.29,64477.94
+2026-05-01,Maroc,Électronique,65434.29,21377.34
+2026-05-01,Maroc,Électroménager,125993.15,36410.9
+2026-05-01,Maroc,Accessoires Pro,46005.4,20739.51
+2026-05-01,Côte d'Ivoire,Informatique & IA,225744.43,63590.45
+2026-05-01,Côte d'Ivoire,Électronique,95892.79,30927.02
+2026-05-01,Côte d'Ivoire,Électroménager,99323.27,30677.99
+2026-05-01,Côte d'Ivoire,Accessoires Pro,39179.43,17870.5
+2026-05-01,Bénin,Informatique & IA,186592.43,59643.44
+2026-05-01,Bénin,Électronique,93279.17,30467.21
+2026-05-01,Bénin,Électroménager,94767.93,28921.27
+2026-05-01,Bénin,Accessoires Pro,30933.13,13703.48
+2026-06-01,France,Informatique & IA,258310.49,78555.63
+2026-06-01,France,Électronique,133339.68,42172.1
+2026-06-01,France,Électroménager,174487.18,52125.31
+2026-06-01,France,Accessoires Pro,54218.52,25780.46
+2026-06-01,Maroc,Informatique & IA,185723.57,52679.63
+2026-06-01,Maroc,Électronique,147388.16,44468.86
+2026-06-01,Maroc,Électroménager,130210.3,42355.54
+2026-06-01,Maroc,Accessoires Pro,31275.54,12178.43
+2026-06-01,Côte d'Ivoire,Informatique & IA,184414.94,53723.85
+2026-06-01,Côte d'Ivoire,Électronique,147897.36,47058.94
+2026-06-01,Côte d'Ivoire,Électroménager,102204.88,32837.87
+2026-06-01,Côte d'Ivoire,Accessoires Pro,36506.2,16094.54
+2026-06-01,Bénin,Informatique & IA,169017.76,52630.4
+2026-06-01,Bénin,Électronique,80931.33,29268.6
+2026-06-01,Bénin,Électroménager,105816.13,30883.95
+2026-06-01,Bénin,Accessoires Pro,25492.43,10889.19
+2026-07-01,France,Informatique & IA,246463.05,74110.26
+2026-07-01,France,Électronique,117799.5,39726.85
+2026-07-01,France,Électroménager,141163.77,46144.03
+2026-07-01,France,Accessoires Pro,41453.07,18902.91
+2026-07-01,Maroc,Informatique & IA,212679.07,65211.64
+2026-07-01,Maroc,Électronique,95625.77,31185.04
+2026-07-01,Maroc,Électroménager,75858.71,25864.46
+2026-07-01,Maroc,Accessoires Pro,37784.48,15972.03
+2026-07-01,Côte d'Ivoire,Informatique & IA,118842.27,39993.05
+2026-07-01,Côte d'Ivoire,Électronique,97943.92,31630.53
+2026-07-01,Côte d'Ivoire,Électroménager,124080.25,42161.65
+2026-07-01,Côte d'Ivoire,Accessoires Pro,40141.48,17700.81
+2026-07-01,Bénin,Informatique & IA,142787.8,43323.14
+2026-07-01,Bénin,Électronique,72174.53,23470.74
+2026-07-01,Bénin,Électroménager,96334.97,30641.64
+2026-07-01,Bénin,Accessoires Pro,31559.55,13771.83
+2026-08-01,France,Informatique & IA,225927.18,68329.8
+2026-08-01,France,Électronique,132792.42,44141.08
+2026-08-01,France,Électroménager,137112.71,47607.52
+2026-08-01,France,Accessoires Pro,58943.83,25949.59
+2026-08-01,Maroc,Informatique & IA,228926.1,72061.83
+2026-08-01,Maroc,Électronique,81727.73,26384.65
+2026-08-01,Maroc,Électroménager,112958.38,34529.56
+2026-08-01,Maroc,Accessoires Pro,29238.54,13810.6
+2026-08-01,Côte d'Ivoire,Informatique & IA,221905.27,63982.53
+2026-08-01,Côte d'Ivoire,Électronique,78488.79,25464.89
+2026-08-01,Côte d'Ivoire,Électroménager,109776.17,31463.25
+2026-08-01,Côte d'Ivoire,Accessoires Pro,42313.18,19748.25
+2026-08-01,Bénin,Informatique & IA,189367.62,53222.1
+2026-08-01,Bénin,Électronique,117388.02,37287.41
+2026-08-01,Bénin,Électroménager,112201.75,33736.6
+2026-08-01,Bénin,Accessoires Pro,30061.8,13288.51
+2026-09-01,France,Informatique & IA,267645.06,85938.99
+2026-09-01,France,Électronique,149438.73,48382.95
+2026-09-01,France,Électroménager,129306.23,41629.12
+2026-09-01,France,Accessoires Pro,48350.01,22326.03
+2026-09-01,Maroc,Informatique & IA,227156.85,68336.53
+2026-09-01,Maroc,Électronique,114728.39,38538.52
+2026-09-01,Maroc,Électroménager,150252.45,44137.78
+2026-09-01,Maroc,Accessoires Pro,45349.99,19047.53
+2026-09-01,Côte d'Ivoire,Informatique & IA,371249.45,113100.83
+2026-09-01,Côte d'Ivoire,Électronique,103319.24,37078.45
+2026-09-01,Côte d'Ivoire,Électroménager,134645.31,38096.17
+2026-09-01,Côte d'Ivoire,Accessoires Pro,38188.28,18464.39
+2026-09-01,Bénin,Informatique & IA,234863.17,67504.93
+2026-09-01,Bénin,Électronique,98493.57,30761.05
+2026-09-01,Bénin,Électroménager,135601.75,42525.54
+2026-09-01,Bénin,Accessoires Pro,41165.29,17877.55
+2026-10-01,France,Informatique & IA,249401.11,77172.96
+2026-10-01,France,Électronique,168843.65,55228.27
+2026-10-01,France,Électroménager,189007.93,57873.46
+2026-10-01,France,Accessoires Pro,45218.5,19940.87
+2026-10-01,Maroc,Informatique & IA,293518.29,87525.31
+2026-10-01,Maroc,Électronique,133258.51,44007.58
+2026-10-01,Maroc,Électroménager,119148.92,35689.72
+2026-10-01,Maroc,Accessoires Pro,44051.57,19534.54
+2026-10-01,Côte d'Ivoire,Informatique & IA,191486.15,58008.64
+2026-10-01,Côte d'Ivoire,Électronique,111656.89,36334.01
+2026-10-01,Côte d'Ivoire,Électroménager,131699.04,38831.97
+2026-10-01,Côte d'Ivoire,Accessoires Pro,44101.65,19194.17
+2026-10-01,Bénin,Informatique & IA,161360.32,49107.29
+2026-10-01,Bénin,Électronique,122269.57,38703.42
+2026-10-01,Bénin,Électroménager,142199.22,41529.38
+2026-10-01,Bénin,Accessoires Pro,39275.66,15858.74
+2026-11-01,France,Informatique & IA,361845.39,113845.79
+2026-11-01,France,Électronique,181633.05,55743.88
+2026-11-01,France,Électroménager,171646.31,57064.6
+2026-11-01,France,Accessoires Pro,52428.53,23274.31
+2026-11-01,Maroc,Informatique & IA,297766.11,97620.99
+2026-11-01,Maroc,Électronique,95895.41,32956.64
+2026-11-01,Maroc,Électroménager,168521.11,48622.66
+2026-11-01,Maroc,Accessoires Pro,49039.29,22092.11
+2026-11-01,Côte d'Ivoire,Informatique & IA,261288.62,77070.62
+2026-11-01,Côte d'Ivoire,Électronique,155217.8,48317.03
+2026-11-01,Côte d'Ivoire,Électroménager,144708.31,44673.02
+2026-11-01,Côte d'Ivoire,Accessoires Pro,50873.29,22475.41
+2026-11-01,Bénin,Informatique & IA,213408.41,62050.59
+2026-11-01,Bénin,Électronique,109678.74,35873.82
+2026-11-01,Bénin,Électroménager,168287.94,52643.36
+2026-11-01,Bénin,Accessoires Pro,39257.57,17777.52
+2026-12-01,France,Informatique & IA,366830.66,113057.15
+2026-12-01,France,Électronique,165001.03,60537.03
+2026-12-01,France,Électroménager,202562.06,62173.76
+2026-12-01,France,Accessoires Pro,69112.95,28834.19
+2026-12-01,Maroc,Informatique & IA,301061.15,99660.45
+2026-12-01,Maroc,Électronique,115050.76,39241.2
+2026-12-01,Maroc,Électroménager,189995.32,60779.29
+2026-12-01,Maroc,Accessoires Pro,50731.09,21636.88
+2026-12-01,Côte d'Ivoire,Informatique & IA,319388.81,92640.62
+2026-12-01,Côte d'Ivoire,Électronique,156337.07,44967.27
+2026-12-01,Côte d'Ivoire,Électroménager,164631.82,54538.08
+2026-12-01,Côte d'Ivoire,Accessoires Pro,55951.5,25184.4
+2026-12-01,Bénin,Informatique & IA,242040.33,73266.2
+2026-12-01,Bénin,Électronique,127124.23,41706.47
+2026-12-01,Bénin,Électroménager,135834.51,42606.69
+2026-12-01,Bénin,Accessoires Pro,46938.28,21515.42

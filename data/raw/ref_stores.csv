@@ -1,0 +1,13 @@
+store_id,store_name,country,country_code,region
+ST_FR_01,Paris Haussmann,France,FR,Europe
+ST_FR_02,Lyon Part-Dieu,France,FR,Europe
+ST_FR_03,Marseille Prado,France,FR,Europe
+ST_MA_01,Casablanca Anfa,Maroc,MA,Afrique du Nord
+ST_MA_02,Rabat Agdal,Maroc,MA,Afrique du Nord
+ST_MA_03,Tanger City,Maroc,MA,Afrique du Nord
+ST_CI_01,Abidjan Plateau,Côte d'Ivoire,CI,Afrique de l'Ouest
+ST_CI_02,Abidjan Marcory,Côte d'Ivoire,CI,Afrique de l'Ouest
+ST_CI_03,Yamoussoukro Centre,Côte d'Ivoire,CI,Afrique de l'Ouest
+ST_BJ_01,Cotonou Haie Vive,Bénin,BJ,Afrique de l'Ouest
+ST_BJ_02,Cotonou Ganhi,Bénin,BJ,Afrique de l'Ouest
+ST_BJ_03,Porto-Novo Capitale,Bénin,BJ,Afrique de l'Ouest
